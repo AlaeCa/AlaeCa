@@ -54,11 +54,7 @@
   <img src="https://streak-stats.demolab.com?user=AlaeCa&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%"/>
 </p>
 
-## 🏆 Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlaeCa&theme=nord&no-frame=true&row=2&column=4"/>
-</p>
 
 ## 📈 Activity Graph
 
@@ -81,18 +77,3 @@
 
 ![Java](https://img.shields.io/badge/-Java-6E40C9?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/-Shell-6E40C9?style=for-the-badge&logo=shell&logoColor=white) ![Typescript](https://img.shields.io/badge/-Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Javascript](https://img.shields.io/badge/-Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-6E40C9?style=for-the-badge&logo=c&logoColor=white) ![PL/SQL](https://img.shields.io/badge/-PL%2FSQL-6E40C9?style=for-the-badge&logo=plsql&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6E40C9?style=for-the-badge&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-6E40C9?style=for-the-badge&logo=fastapi&logoColor=white) ![Spring Cloud](https://img.shields.io/badge/-Spring%20Cloud-6E40C9?style=for-the-badge&logo=springcloud&logoColor=white) ![LLM](https://img.shields.io/badge/-LLM-6E40C9?style=for-the-badge&logo=llm&logoColor=white) ![RAG](https://img.shields.io/badge/-RAG-6E40C9?style=for-the-badge&logo=rag&logoColor=white) ![Agents AI](https://img.shields.io/badge/-Agents%20AI-6E40C9?style=for-the-badge&logo=agentsai&logoColor=white) ![LangChain](https://img.shields.io/badge/-LangChain-6E40C9?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-6E40C9?style=for-the-badge&logo=langgraph&logoColor=white) ![LangSmith](https://img.shields.io/badge/-LangSmith-6E40C9?style=for-the-badge&logo=langsmith&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-6E40C9?style=for-the-badge&logo=angular&logoColor=white) ![React Native](https://img.shields.io/badge/-React%20Native-6E40C9?style=for-the-badge&logo=reactnative&logoColor=white) ![Git](https://img.shields.io/badge/-Git-6E40C9?style=for-the-badge&logo=git&logoColor=white) ![Gitlab CI/CD](https://img.shields.io/badge/-Gitlab%20CI%2FCD-6E40C9?style=for-the-badge&logo=gitlabcicd&logoColor=white) ![Github Actions](https://img.shields.io/badge/-Github%20Actions-6E40C9?style=for-the-badge&logo=githubactions&logoColor=white) ![Terraform (IaC)](https://img.shields.io/badge/-Terraform%20(IaC)-6E40C9?style=for-the-badge&logo=terraformiac&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-6E40C9?style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![AZURE](https://img.shields.io/badge/-AZURE-6E40C9?style=for-the-badge&logo=azure&logoColor=white) ![LINUX](https://img.shields.io/badge/-LINUX-6E40C9?style=for-the-badge&logo=linux&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-6E40C9?style=for-the-badge&logo=mcp&logoColor=white) ![Postgres](https://img.shields.io/badge/-Postgres-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![mongodb](https://img.shields.io/badge/-mongodb-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![mysql](https://img.shields.io/badge/-mysql-6E40C9?style=for-the-badge&logo=mysql&logoColor=white) ![oraccle](https://img.shields.io/badge/-oraccle-6E40C9?style=for-the-badge&logo=oraccle&logoColor=white) ![Oracle Database](https://img.shields.io/badge/-Oracle%20Database-6E40C9?style=for-the-badge&logo=oracledatabase&logoColor=white) ![sql server](https://img.shields.io/badge/-sql%20server-6E40C9?style=for-the-badge&logo=sqlserver&logoColor=white) ![flyway](https://img.shields.io/badge/-flyway-6E40C9?style=for-the-badge&logo=flyway&logoColor=white) ![junit](https://img.shields.io/badge/-junit-6E40C9?style=for-the-badge&logo=junit&logoColor=white) ![mockito](https://img.shields.io/badge/-mockito-6E40C9?style=for-the-badge&logo=mockito&logoColor=white) ![jest](https://img.shields.io/badge/-jest-6E40C9?style=for-the-badge&logo=jest&logoColor=white) ![selenium](https://img.shields.io/badge/-selenium-6E40C9?style=for-the-badge&logo=selenium&logoColor=white) ![sonarqube](https://img.shields.io/badge/-sonarqube-6E40C9?style=for-the-badge&logo=sonarqube&logoColor=white) ![postman](https://img.shields.io/badge/-postman-6E40C9?style=for-the-badge&logo=postman&logoColor=white) ![swagger](https://img.shields.io/badge/-swagger-6E40C9?style=for-the-badge&logo=swagger&logoColor=white)
 
-## 👁️ Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlaeCa&style=flat-square&color=00FF41" alt="Profile views"/>
-</p>
-
-## ✨ Quote
-
-> YOUR_QUOTE
-
-## 👥 Followers
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/AlaeCa?style=for-the-badge&color=00FF41&labelColor=000000" alt="Followers"/>
-</p>
